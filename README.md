@@ -20,3 +20,48 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Education
+
+**B.Tech Computer Science and Engineering (AI & ML)**  
+K.R. Mangalam University, Gurugram
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, C++, JavaScript |
+| Web Development | HTML, CSS |
+| Development Tools | Git, GitHub, VS Code |
+| Linux & Automation | Linux, Bash |
+| API & Data | REST APIs, JSON |
+
+## Featured Projects
+
+### 1. DeveloperPortfolio
+
+A semester capstone demonstrating Linux commands, Bash scripting, Git workflows, API interaction and technical documentation.
+
+[View Repository](https://github.com/themohaksharma/DeveloperPortfolio)
+
+### 2. Sahayak
+
+A multilingual assistant designed to help users explore government schemes.
+
+[View Repository](https://github.com/themohaksharma/sahayak)
+
+### 3. FlowPilot
+
+A financial management workspace prototype for small businesses.
+
+[View Repository](https://github.com/themohaksharma/FlowPilot)
+
+### 4. ShelfWise
+
+A shop management application for small retail businesses.
+
+[View Repository](https://github.com/themohaksharma/ShelfWise)
+
+## Connect With Me
+
+- GitHub: [themohaksharma](https://github.com/themohaksharma)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/themohaksharma)
